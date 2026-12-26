@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">عدسة العالم</string>
+    <string name="alert_channel_name">تنبيهات الطقس الفورية</string>
+    <string name="alert_channel_description">إشعارات فورية عند رصد عواصف أو أمطار غزيرة أو تغير مفاجئ في درجات الحرارة في مواقع الكاميرات</string>
+</resources>

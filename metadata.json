@@ -1,0 +1,6 @@
+{
+  "name": "عدسة العالم",
+  "description": "شاهد العالم عبر كاميرات حية وتابع حالة الطقس الفورية مع نظام تنبيهات جوية ذكي ومخصص لكل موقع.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
